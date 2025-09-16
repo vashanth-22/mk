@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PayGuard Secure Payment Gateway",
+  "description": "A PayPal-like payment gateway that simulates real-time fraud detection on transactions. Users log in with a PAN number to send payments securely.",
+  "requestFramePermissions": []
+}
